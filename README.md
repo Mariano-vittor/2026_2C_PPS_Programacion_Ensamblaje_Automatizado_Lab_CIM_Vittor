@@ -63,33 +63,30 @@ Donde:
 
 ---
 
-# [TÍTULO DEL PROYECTO]
+# Programacion y Diseño de sistema de ensamblaje automatizado
 
-**Tipo:** [PPS | PF]  
-**Año:** [2026] — **Cuatrimestre:** [1C | 2C]  
+PPS
+2026 — 2C
 
-**Carrera:** Ingeniería Mecatrónica  
-**Materia / Curso:** [NOMBRE_DE_LA_MATERIA]  
-**Docente / Cátedra:** [NOMBRE_DOCENTE]  
-**Autor/es:** [APELLIDO, Nombre — Legajo] · [APELLIDO, Nombre — Legajo]
+Ingeniería Mecatrónica  
+Vittor, Mariano
 
 ---
 
 ## Introducción / Objetivo
 
 **Contexto (2–4 líneas):**  
-[Describir contexto general y necesidad.]
+En el laboratorio CIM nos encontramos con un sistema de robots y cinta de transporte, estos se encuentran vinculados entre si para el desarrollo de actividades en conjunto entre ellos.
+Para el desarrollo de distintas actividades se busca llevar a cabo una prueba y simulacion del trabajo en conjunto de los sistemas para la verificacion de que todo funciona correctamente,
+para ello se simulara una actividad de ensamblaje en conjunto y verificar que todo el sistema funciona correctamente.
 
 **Problema a resolver:**  
-[Describir el problema de forma concreta.]
+El sistema vinculado de los distintos robots y cinta necesita ser probado y verificado, verificar que los sistemas funcionen correctamente como la comunicacion serial, el transporte de los distintos carros,
+el ensamblaje y trabajo individual y coordinado de los distintos robots
 
-**Objetivo general:**  
-[Qué logra el sistema.]
-
-**Objetivos específicos (opcional):**
-- [Objetivo 1]
-- [Objetivo 2]
-- [Objetivo 3]
+**Objetivo general:**
+El sistema debe ser capaz de llevar a cabo una secuencia de ensamblaje sin interrupciones ni intervenciones de forma constante y correcta, utilizando la comunicacion serial y la transmision de señales para 
+el trabajo en conjunto.
 
 ---
 
