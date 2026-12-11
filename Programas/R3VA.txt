@@ -1,0 +1,39 @@
+¦                PROGRAM   R3VA
+¦                *********************
+¦   2092: *Verifico espacios libres
+¦   2093: *los espacios 11 y 12 deben estar libres
+¦   2094: IF        CONE[1] = 0
+¦   2096:   ANDIF     CONE[3] = 2
+¦   2098:   GOSUB     GET13
+¦   2099:   SET       CONE[3] = 0
+¦   2101:   GOSUB     PUT11
+¦   2102:   SET       CONE[1] = 2
+¦   2104:   GOTO      1
+¦   2105: ENDIF( 2094)
+¦   2106: IF        CONE[1] = 0
+¦   2108:   ANDIF     CONE[4] = 2
+¦   2110:   GOSUB     GET14
+¦   2111:   SET       CONE[4] = 0
+¦   2113:   GOSUB     PUT11
+¦   2114:   SET       CONE[1] = 2
+¦   2116:   GOTO      1
+¦   2117: ENDIF( 2106)
+¦   2118: IF        CONE[2] = 0
+¦   2120:   ANDIF     CONE[3] = 3
+¦   2122:   GOSUB     GET13
+¦   2123:   SET       CONE[3] = 0
+¦   2125:   GOSUB     PUT12
+¦   2126:   SET       CONE[2] = 3
+¦   2128:   GOTO      1
+¦   2129: ENDIF( 2118)
+¦   2130: IF        CONE[2] = 0
+¦   2132:   ANDIF     CONE[4] = 3
+¦   2134:   GOSUB     GET14
+¦   2135:   SET       CONE[4] = 0
+¦   2137:   GOSUB     PUT12
+¦   2138:   SET       CONE[2] = 3
+¦   2140:   GOTO      1
+¦   2141: ENDIF( 2130)
+¦   2142: LABEL     1
+¦   2143: END
+¦(END)

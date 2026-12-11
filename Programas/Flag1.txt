@@ -1,0 +1,8 @@
+¦                PROGRAM   FLAG1
+¦                *********************
+¦   1826: *enviamos una senal output
+¦   1827: SET       OUT[1] = 1
+¦   1829: DELAY     50
+¦   1830: SET       OUT[1] = 0
+¦   1832: END
+¦(END)

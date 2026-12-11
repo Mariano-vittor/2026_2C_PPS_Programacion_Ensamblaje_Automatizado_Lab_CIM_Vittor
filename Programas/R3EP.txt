@@ -1,0 +1,22 @@
+¦                PROGRAM   R3EP
+¦                *********************
+¦   2002: *programa encargado de juntar las piezas
+¦   2003: OPEN
+¦   2004: *Tomando pieza grande
+¦   2005: MOVED     R2B[3]
+¦   2006: MOVED     R2B[10]
+¦   2007: MOVELD    R2B[7]
+¦   2008: CLOSE
+¦   2009: MOVELD    R2B[10]
+¦   2010: MOVED     R2B[3]
+¦   2011: *Junto las piezas en el punto 12
+¦   2012: MOVED     R2B[5]
+¦   2013: MOVED     R2B[8]
+¦   2014: MOVELD    R2B[6]
+¦   2015: OPEN
+¦   2016: *Ensamblaje de piezas completado
+¦   2017: MOVELD    R2B[8]
+¦   2018: MOVED     R2B[5]
+¦   2019: MOVED     R2A[9]
+¦   2020: END
+¦(END)

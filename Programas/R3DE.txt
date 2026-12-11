@@ -1,0 +1,21 @@
+¦                PROGRAM   R3DE
+¦                *********************
+¦   2060: *programa encargado de devolver
+¦   2061: *el ensamblaje
+¦   2062: OPEN
+¦   2063: *Tomando bandeja de la posicion 12
+¦   2064: MOVED     R2A[9]
+¦   2065: MOVED     R2A[8]
+¦   2066: MOVELD    R2A[7]
+¦   2067: CLOSE
+¦   2068: MOVELD    R2A[8]
+¦   2069: MOVED     R2A[9]
+¦   2070: *Llevando el ensamblaje al carro
+¦   2071: MOVED     R2A[3]
+¦   2072: MOVE      R2A[2]
+¦   2073: MOVELD    R2A[1]
+¦   2074: OPEN
+¦   2075: MOVELD    R2A[2]
+¦   2076: MOVED     R2A[3]
+¦   2077: END
+¦(END)

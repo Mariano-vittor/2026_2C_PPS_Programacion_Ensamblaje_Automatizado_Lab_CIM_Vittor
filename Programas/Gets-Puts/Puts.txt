@@ -1,0 +1,84 @@
+¦                PROGRAM   PUT10
+¦                *********************
+¦   1256: SPEED     15
+¦   1257: SPEEDL        10
+¦   1258: MOVED     CIM2[1]
+¦   1259: MOVED     CIM2[2]
+¦   1260: SPEEDL        25
+¦   1261: MOVELD    CIM2[3]
+¦   1262: SPEEDL        10
+¦   1263: MOVELD    CIM2[4]
+¦   1264: OPEN
+¦   1265: MOVELD    CIM2[3]
+¦   1266: MOVED     CIM2[2]
+¦   1267: MOVED     CIM2[1]
+¦   1268: END
+¦(END)
+
+¦                PROGRAM   PUT11
+¦                *********************
+¦   1270: SPEED     10
+¦   1271: SPEEDL        10
+¦   1272: MOVED     CIM2[1]
+¦   1273: MOVED     CIM2[5]
+¦   1274: SPEEDL        25
+¦   1275: MOVELD    CIM2[6]
+¦   1276: SPEEDL        10
+¦   1277: MOVELD    CIM2[7]
+¦   1278: OPEN
+¦   1279: MOVELD    CIM2[6]
+¦   1280: MOVED     CIM2[5]
+¦   1281: MOVED     CIM2[1]
+¦   1282: END
+¦(END)
+
+¦                PROGRAM   PUT12
+¦                *********************
+¦   1326: SPEED     15
+¦   1327: SPEEDL        10
+¦   1328: MOVED     CIM2[1]
+¦   1329: MOVED     CIM2[8]
+¦   1330: SPEEDL        25
+¦   1331: MOVELD    CIM2[9]
+¦   1332: SPEEDL        10
+¦   1333: MOVELD    CIM2[10]
+¦   1334: OPEN
+¦   1335: MOVELD    CIM2[9]
+¦   1336: MOVED     CIM2[8]
+¦   1337: MOVED     CIM2[1]
+¦   1338: END
+¦(END)
+
+¦                PROGRAM   PUT13
+¦                *********************
+¦   1354: SPEED     15
+¦   1355: SPEEDL        10
+¦   1356: MOVED     CIM2[1]
+¦   1357: MOVED     CIM2[11]
+¦   1358: SPEEDL        25
+¦   1359: MOVELD    CIM2[12]
+¦   1360: SPEEDL        10
+¦   1361: MOVELD    CIM2[13]
+¦   1362: OPEN
+¦   1363: MOVELD    CIM2[12]
+¦   1364: MOVED     CIM2[11]
+¦   1365: MOVED     CIM2[1]
+¦   1366: END
+¦(END)
+
+¦                PROGRAM   PUT14
+¦                *********************
+¦   1382: SPEED     15
+¦   1383: SPEEDL        10
+¦   1384: MOVED     CIM2[1]
+¦   1385: MOVED     CIM2[14]
+¦   1386: SPEEDL        25
+¦   1387: MOVELD    CIM2[15]
+¦   1388: SPEEDL        10
+¦   1389: MOVELD    CIM2[16]
+¦   1390: OPEN
+¦   1391: MOVELD    CIM2[15]
+¦   1392: MOVED     CIM2[14]
+¦   1393: MOVED     CIM2[1]
+¦   1394: END
+¦(END)

@@ -1,0 +1,41 @@
+¦                PROGRAM   R3PP
+¦                *********************
+¦   1861: *Programa principal
+¦   1862: *Inicializo varibles
+¦   1863: SPEED     20
+¦   1864: SPEEDL        15
+¦   1865: PRINTLN   "!!Aviso!!"
+¦   1866: PRINTLN   "Todas las posiciones deben estar vacias"
+¦   1867: SET       CONE[1] = 0
+¦   1869: SET       CONE[2] = 0
+¦   1871: SET       CONE[3] = 0
+¦   1873: SET       CONE[4] = 0
+¦   1875: SET       CONC = 0
+¦   1876: MOVED     R2A[10]
+¦   1877: *inicio los triggers
+¦   1878: TRIGGER   FLAG3 BY IN 1 1
+¦   1879: TRIGGER   FLAG3 BY IN 2 1
+¦   1880: TRIGGER   FLAG3 BY IN 3 1
+¦   1881: LABEL     1
+¦   1882: *Verifico si llego un carro
+¦   1883: GOSUB     R3IFC
+¦   1884: *Verifico si puedo ensamblar
+¦   1885: GOSUB     R3VE
+¦   1886: *Verifico si tengo almacenamiento libre
+¦   1887: GOSUB     R3VA
+¦   1888: DELAY     200
+¦   1889: *Control de variables
+¦   1890: PRINTLN   "Senal del carro "
+¦   1891: PRINT     CONC
+¦   1892: PRINTLN   "Posicion 11 "
+¦   1893: PRINT     CONE[1]
+¦   1895: PRINTLN   "Posicion 12 "
+¦   1896: PRINT     CONE[2]
+¦   1898: PRINTLN   "Posicion 13 "
+¦   1899: PRINT     CONE[3]
+¦   1901: PRINTLN   "Posicion 14 "
+¦   1902: PRINT     CONE[4]
+¦   1904: PRINTLN   "=========="
+¦   1905: GOTO      1
+¦   1906: END
+¦(END)

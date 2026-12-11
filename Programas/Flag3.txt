@@ -1,0 +1,23 @@
+¦                PROGRAM   FLAG3
+¦                *********************
+¦   1837: *Programa trigger de senal
+¦   1838: *Verifico si llego un carro vacio
+¦   1839: IF        IN[1] = 1
+¦   1841:   SET       CONC = 1
+¦   1842:   DELAY     500
+¦   1843:   TRIGGER   FLAG3 BY IN 1 1
+¦   1844: ENDIF( 1839)
+¦   1845: *Verifico si llego pieza grande
+¦   1846: IF        IN[2] = 1
+¦   1848:   SET       CONC = 2
+¦   1849:   DELAY     500
+¦   1850:   TRIGGER   FLAG3 BY IN 2 1
+¦   1851: ENDIF( 1846)
+¦   1852: *Verifico si llego doble pieza
+¦   1853: IF        IN[3] = 1
+¦   1855:   SET       CONC = 3
+¦   1856:   DELAY     500
+¦   1857:   TRIGGER   FLAG3 BY IN 3 1
+¦   1858: ENDIF( 1853)
+¦   1859: END
+¦(END)
